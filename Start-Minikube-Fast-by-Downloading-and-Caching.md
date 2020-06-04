@@ -39,7 +39,7 @@ For the special case that
 you can create the following directory hierarchy and download the required files from a mirror.
 
 ```
-$HOME/.minikube/cache/home/yi/.minikube/cache/
+$HOME/.minikube/cache/
 ├── linux
 │   └── v1.18.3
 │       ├── kubeadm
