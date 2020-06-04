@@ -1,4 +1,9 @@
-Minikube is important for developers to run a Kubernetes cluster locally.  At the time of writing, the most recent version of minikube is 1.11.0, which you can download from its official distribution site
+Minikube is important for developers to run a Kubernetes cluster locally.  SQLFlow developers and end-users use it to run local deployment of the SQLFlow service.
+
+
+## Download and Install
+
+At the time of writing, the most recent version of minikube is 1.11.0, which you can download from its official distribution site
 
 ```bash
 curl -Lo minikube https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
@@ -17,7 +22,9 @@ chmod +x minikube
 sudo mv minikube /usr/local/bin
 ```
 
-Then, assuming that you are working in a Linux host (VM or bare metal) with Docker installed, you can start and run your local Kubernetes cluster using the following command.
+## Run a Local Cluster
+
+Assuming that you are working in a Linux host (VM or bare metal) with Docker installed, you can start and run your local Kubernetes cluster using the following command.
 
 ```bash
 minikube config set memory 8192  # Use more memory than the default.
@@ -26,7 +33,9 @@ minikube set vm-driver docker    # Use Docker containers than VirtualBox VMs.
 minikube start                   # Start and run the local Kubernetes cluster.
 ```
 
-However, the above process could be slow as minikube downloads necessary Docker images and other necessary files.  If you have slow Internet connection to the official distribution sites of the above files, you can alternatively download these files from a mirror site (if there is any) into your `$HOME/.minikube/cache` directory before running the `minikube start` command.  This works because minikube tries to find cached files before downloading.  An example checking is as follows:
+## Download and Cache Dependencies
+
+However, the above process could be slow as minikube downloads necessary Docker images and other necessary files.  If you have a slow Internet connection to the official distribution sites of the above files, you can alternatively download these files from a mirror site (if there is any) into your `$HOME/.minikube/cache` directory before running the `minikube start` command.  This works because minikube tries to find cached files before downloading.  An example checking is as follows:
 
 https://github.com/kubernetes/minikube/blob/ecaaeaf99c6aa6fd8d4229b9b754854abc506159/pkg/minikube/download/preload.go#L100-L105
 
