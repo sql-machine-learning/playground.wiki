@@ -24,6 +24,21 @@ For developers who have a slow Internet connection to Google Cloud, but wants to
    minikube start --vm-driver=docker
    ```
 
+1. To verify the cluster is running, you need `kubectl`.
+
+   ```bash
+   cd ~
+   curl -LO http://cdn.sqlflow.tech/minikube/v1.18.3/cache/linux/v1.18.3/kubectl
+   chmod +x kubectl
+   sudo mv kubectl /usr/local/bin
+   ```
+
+   then, you can run the following command to inquiry (virtual) nodes in the local cluster:
+
+   ```bash
+   kubectl get nodes
+   ```
+
 ## The Longer Version
 
 Minikube is important for developers to run a Kubernetes cluster locally.  SQLFlow developers and end-users use it to run local deployment of the SQLFlow service.
