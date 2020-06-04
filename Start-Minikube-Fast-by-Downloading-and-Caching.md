@@ -39,7 +39,13 @@ For the special case that
 you can create the following directory hierarchy and download the required files from a mirror.
 
 ```
-$HOME/.minikube/cache
-   linux
-   preloaded-tarball
+$HOME/.minikube/cache/home/yi/.minikube/cache/
+├── linux
+│   └── v1.18.3
+│       ├── kubeadm
+│       ├── kubectl
+│       └── kubelet
+└── preloaded-tarball
+    ├── preloaded-images-k8s-v3-v1.18.3-docker-overlay2-amd64.tar.lz4
+    └── preloaded-images-k8s-v3-v1.18.3-docker-overlay2-amd64.tar.lz4.checksum
 ```
