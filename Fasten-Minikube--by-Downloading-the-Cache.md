@@ -49,11 +49,6 @@ you can create the following directory hierarchy and download the required files
 
 ```
 $HOME/.minikube/cache/
-├── linux
-│   └── v1.18.3
-│       ├── kubeadm
-│       ├── kubectl
-│       └── kubelet
 └── preloaded-tarball
     ├── preloaded-images-k8s-v3-v1.18.3-docker-overlay2-amd64.tar.lz4
     └── preloaded-images-k8s-v3-v1.18.3-docker-overlay2-amd64.tar.lz4.checksum
@@ -63,13 +58,6 @@ SQLFlow developers can download the above files from our development mirror.
 
 ```bash
 export CACHE_SITE="http://cdn.sqlflow.tech/minikube/v1.18.3/cache"
-
-mkdir -p $HOME/.minikube/cache/linux/v1.18.3
-cd $HOME/.minikube/cache/linux/v1.18.3
-curl -LO $CACHE_SITE/linux/v1.18.3/kubectl
-curl -LO $CACHE_SITE/linux/v1.18.3/kubeadm
-curl -LO $CACHE_SITE/linux/v1.18.3/kubelet
-
 mkdir -p $HOME/.minikube/cache/preloaded-tarball
 cd $HOME/.minikube/cache/preloaded-tarball
 curl -LO $CACHE_SITE/preloaded-tarball/preloaded-images-k8s-v3-v1.18.3-docker-overlay2-amd64.tar.lz4
